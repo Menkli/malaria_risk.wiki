@@ -21,7 +21,8 @@ Welcome to the Wiki of this repository! Here, we collect experiences and issues 
      1. [wpgpDownloadR](https://github.com/wpgp/wpgpDownloadR): I used this for quite some time. Now, I have problems downloading the DRC (COD) data because the country is so big and the file size is large. Additionally, while it is possible to download the normal population statistics, the UN-adjusted version is not available in this package. The R package on GitHub has not been updated in 5 years.
      2. [wopr](https://github.com/wpgp/wopr): Is currently still in development. Seems to be a promising and convenient way to access the data, but right now there are only a few countries available.
    - Worldpop suggests [a range of R libraries](https://www.worldpop.org/sdi/plugins/) to access their data. I have not tested all of them yet.
-   - The allocated cost algorithm was at the core of this indicator. It is currently implemented in SAGA GIS. A SAGA GIS interface to R exists, but I was not yet successful in getting it to work.
+   
+- The allocated cost algorithm was at the core of this indicator. It is currently implemented in SAGA GIS. A SAGA GIS interface to R exists, but I was not yet successful in getting it to work.
 
 5. **Experiences with Seasonal Precipitation Indicator**
    - Historical precipitation data and seasonal precipitation data for the AOI are available via the CHIRPS (historical) and Copernicus Climate Data Store (forecast). The download from the CHIRPS server worked very well via R. Copernicus Climate Store Data is
