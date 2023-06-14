@@ -17,7 +17,6 @@ Data used: **Walking-only travel time to healthcare map without access to motori
 Reference: [Weiss, D. J., et al. "Global maps of travel time to healthcare facilities." Nature Medicine 26.12 (2020): 1835-1838.](https://www.nature.com/articles/s41591-020-1059-1)  
 
 The healthcare facilities dataset is documented in [Maina, Joseph, et al. "A spatial database of health facilities managed by the public health sector in sub Saharan Africa." Scientific data 6.1 (2019): 1-8.](https://www.nature.com/articles/s41597-019-0142-2) 
-Data used: **A global friction surface enumerating land-based travel speed for a nominal year 2015** 
  
 The procedure for designing a global friction surface and gerating a dataset from it that describes travel time to cities is documented in [Weiss, D. J., et al. "A global map of travel time to cities to assess inequalities in accessibility in 2015." Nature 553.7688 (2018): 333-336.](https://www.nature.com/articles/nature25181?sf178829837=1)  
 
