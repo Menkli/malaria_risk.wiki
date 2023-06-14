@@ -1,13 +1,27 @@
-Wiki
+Certainly! Here's the formatted text using Markdown:
 
-In this Wiki, experiences and issues with the data access packages are collected. 
+## Wiki
 
-1. Experiences with conflict hotspots indicator
-2. Experiences with malaria incidence change indicator  
-3. Experiences with walking time to closest healthcare facility indicator
-- For this indicator, popluation statistics are needed. A review of available statistics gave that Worldpop UN adjusted would be the most appropriate disaggregated population statistic. To access the Worldpop data, there are several options.
-    1. [wpgpDownloadR](https://github.com/wpgp/wpgpDownloadR): I used this for quite some time. Now, I have problems downloading the DRC (COD) data, because the country is so big and respectively the file is big. Additionally, while it is possible to download the normal population statistics, the UN adjusted version is not available in this package. R package on Github has not been updated in 5 years.
-    2. [wopr](https://github.com/wpgp/wopr): Is currently still in development. Seems to be a promisiong and conventient way to access the data, but right now there are only a few countries available. 
-- Worldpop suggests [a range of R libraries](https://www.worldpop.org/sdi/plugins/) to access their data. I have not tested all of them yet.
-4. Experiences with population served by the same healthcare facility indicator
-5. Experiences with seasonal precipitation indicator
+Welcome to the Wiki of this repository! Here, we collect experiences and issues related to the data access packages used in the project.
+
+1. **Experiences with Conflict Hotspots Indicator**
+   - ACLED access key must first be granted. But for this project, this was no problem. Only one email was necessary, describing that this project is conducted in the domain of humanitarian action. We did not need an updated key yet.
+
+2. **Experiences with Malaria Incidence Change Indicator**
+   - Plasmodium falciparum incidence data was available via download for the years 2000-2017. The years 2018 to 2020 are also available, but not via the malariaAtlas R package (had to be downloaded manually).
+
+3. **Experiences with Walking Time to Closest Healthcare Facility Indicator**
+ 
+   Regarding the walking time data:
+   - A great modeled dataset is available that has global coverage and a resolution of 1km. It details for every location in the world the walking time to the closest healthcare facility. For the area that falls into the projects AOI, the information on the location of the healthcare facilities was the database assembles by Maina (2019). This database was curated with a lot of effort and the whole process is described in a high-ranking publication. It is the best available. However, it has not been updated since then, so it might be quite outdated. Furthermore, it was not locatable anymore via the links provided in the paper. Also, a Google search was not able to retrieve the original data. An updated version of the database is announced, though. The process of how the walking time was modeled is described in Weiss (2019). As covariates that determine the walking time, they used [...]. As limitations, they state that [...]. As strengths, they state that [...]. It is not possible to access the original model and redo the analysis with own healthcare facilities and covariates.
+
+4. **Experiences with Population Served by the Same Healthcare Facility Indicator**
+
+ - For this indicator, population statistics are needed. A review of available statistics gave that Worldpop UN adjusted would be the most appropriate disaggregated population statistic. To access the Worldpop data, there are several options:
+     1. [wpgpDownloadR](https://github.com/wpgp/wpgpDownloadR): I used this for quite some time. Now, I have problems downloading the DRC (COD) data because the country is so big and the file size is large. Additionally, while it is possible to download the normal population statistics, the UN-adjusted version is not available in this package. The R package on GitHub has not been updated in 5 years.
+     2. [wopr](https://github.com/wpgp/wopr): Is currently still in development. Seems to be a promising and convenient way to access the data, but right now there are only a few countries available.
+   - Worldpop suggests [a range of R libraries](https://www.worldpop.org/sdi/plugins/) to access their data. I have not tested all of them yet.
+   - The allocated cost algorithm was at the core of this indicator. It is currently implemented in SAGA GIS. A SAGA GIS interface to R exists, but I was not yet successful in getting it to work.
+
+5. **Experiences with Seasonal Precipitation Indicator**
+   - Historical precipitation data and seasonal precipitation data for the AOI are available via the CHIRPS (historical) and Copernicus Climate Data Store (forecast). The download from the CHIRPS server worked very well via R. Copernicus Climate Store Data is
