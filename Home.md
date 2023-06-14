@@ -1,8 +1,6 @@
-Certainly! Here's the formatted text using Markdown:
+# Wiki
 
-## Wiki
-
-Welcome to the Wiki of this repository! Here, we collect experiences and issues related to the data access packages used in the project.
+Here, we collect experiences and issues related to the data access packages used in the project.
 
 1. **Experiences with Conflict Hotspots Indicator**
    - ACLED access key must first be granted. But for this project, this was no problem. Only one email was necessary, describing that this project is conducted in the domain of humanitarian action. We did not need an updated key yet.
