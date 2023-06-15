@@ -3,6 +3,9 @@
 - Publication in The Lancet (impact factor: 202 in 2021)
 - Citations (as of 15.06.23): 326 (Google Scholar)  
 
+
+
+(Mention that malaria has gone down a lot since 2000 and still is much lower than then today.)
 Implications (strengths, limitations)
 Experiences
 Overall satisfaction with indicator?
