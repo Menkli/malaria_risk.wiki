@@ -23,6 +23,19 @@ The publication focuses on the following aspects:
 
 The publication reveals that global P. falciparum incidence and mortality peaked between 2002 and 2005 and have since declined across all age groups and regions.
 
-## Implications (strengths, limitations)  
+**Strengths:**
+- Enables fine-grained evaluations of the relationships between interventions and burden.
+- Increases the number of observations from 106 endemic countries to 1.6 million pixels, covering a wide range of settings.
+- Contributes directly to global malaria burden estimates and forms the basis of official UN numbers used by agencies and ministries of health.
+
+**Limitations/Future research:**
+- Incorporating surveillance data in sub-Saharan African countries where the cartographic method was applied.
+- Surveillance data lacks potential biases within the P. falciparum dataset, including clustering of points in high-burden areas from literature.
+- Issues related to the timing of PR survey collection relative to seasonally variable malaria transmission.
+- Challenge of distinguishing true cases of clinical malaria from asymptomatic infections in reported cases.
+- Disparities between causal and non-causal infections in defining incidence, potentially leading to large discrepancies with active case detection data.
+- Ideal situation would involve hybridizing cartographic and surveillance methods, but it requires high-quality data and rare confluence of data types.
+- Exploring hybrid approaches and methods for quantifying factors leading to disparities between competing methods in future maps.
+ 
 ## Experiences with accessing the data  
 ## Overall satisfaction with indicator for its intended use in the case study  
