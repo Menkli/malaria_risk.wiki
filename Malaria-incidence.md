@@ -38,4 +38,13 @@ The publication reveals that global P. falciparum incidence and mortality peaked
 - Exploring hybrid approaches and methods for quantifying factors leading to disparities between competing methods in future maps.
  
 ## Experiences with accessing the data  
+Reference: [malariaAtlas: an R interface to global malariometric data hosted by the Malaria Atlas Project](https://doi.org/10.1186/s12936-018-2500-5)  
+
+"The Malaria Atlas Project (MAP) has worked to assemble and maintain a global open-access database of spatial malarimetric data for over a decade. THe R package malariaAtlas provides a direct interface to MAP's rountiely-updated malariometric databases and research outputs."
+
+We retrieved the following dataset from the above described database using `malariaAtlas` to model our indicator:
+*[Number of newly diagnosed Plasmodium falciparum cases per 1,000 population, on a given year](https://data.malariaatlas.org/maps?layers=Malaria:202206_Global_Pf_Incidence_Rate)* for the years 2000-2017.
+
+In addition, we downloaded *Number of newly diagnosed Plasmodium falciparum cases per 1,000 population* for the years 2018, 2019 and 2020 manually from the Malaria Atlas Project website, as this data was not retrievable via `malariaAtlas` at the time of conducting the case study.
+
 ## Overall satisfaction with indicator for its intended use in the case study  
